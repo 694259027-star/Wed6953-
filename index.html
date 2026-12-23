@@ -40,13 +40,27 @@
             border-radius: 50px;
 
             padding: 20px 0 20px 0;
+        }
 
-            footer {
-                background-color: #000;
-                color: #ffffff;
-                padding: 30px;
-                text-align: center;
-            }
+        footer {
+            background-color: #000;
+            color: #ffffff;
+            padding: 30px;
+            text-align: center;
+        }
+
+        a {
+            color: #ff0000;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: rgb(0, 185, 0);
+            text-decoration: underline;
+        }
+
+        ul {
+            list-style-type: square;
         }
     </style>
 </head>
@@ -95,7 +109,7 @@
         <hr>
 
         <!-- เนื้อหาส่วนที่ 2 -->
-        <h2 id = "HTML Document Structure" class="subtitle-color">HTML Document Structure</h2>
+        <h2 id="HTML Document Structure" class="subtitle-color">HTML Document Structure</h2>
         <p>An HTML document has the following basic structure...</p>
         <pre>
             &lt;!DOCTYPE html>: ระบุว่าเป็นเอกสาร HTML5
@@ -118,8 +132,11 @@
         <hr>
 
         <!-- เนื้อหาส่วนที่ 3 -->
-        <h2 id = "Heading" class=>Heading</h2>
-        <p style="color: rgb(5, 134, 255);">workshop</p>
+        <h2 id="Heading" class=>Heading</h2>
+        <div>
+            <a href="W04-1_heading.html">workshop 1</a>|
+            <a href="W04-2_heading.html">workshop 2</a>
+        </div>
         <pre>
             HTML headings are defined with the &lt;h1> to &lt;h6> tags...
                     - &lt;h1&gt;: Heading 1
@@ -136,8 +153,8 @@
         <hr>
 
         <!-- เนื้อหาส่วนที่ 4 -->
-        <h2 id ="Paragraph"class ="subtitle-color">Paragraph</h2>
-        <p style="color: rgb(5, 134, 255);">workshop</p>
+        <h2 id="Paragraph" class="subtitle-color">Paragraph</h2>
+        <p><a href="#Workshop">workshop</a></p>
         <pre>
            HTML paragraphs are defined with the &lt;p> tag...
             - &lt;p&gt;: Paragraph
@@ -149,8 +166,8 @@
         <hr>
 
         <!-- เนื้อหาส่วนที่ 5 -->
-        <h2 id ="Text Formatting"class ="subtitle-color">Text Formatting</h2>
-        <p style="color: rgb(5, 134, 255);">workshop</p>
+        <h2 id="Text Formatting" class="subtitle-color">Text Formatting</h2>
+        <p><a href="#Workshop">workshop</a></p>
         <pre>
            HTML provides various elements to format text...
                 - &lt;h1&gt; to &lt;h6&gt;: Headings
@@ -182,10 +199,10 @@
         <hr>
 
         <!-- เนื้อหาส่วนที่ 6 -->
-        <h2 id ="Creating Links"class ="subtitle-color">Creating Links</h2>
-        <p style="color: rgb(5, 134, 255);">workshop</p>
+        <h2 id="Creating Links" class="subtitle-color">Creating Links</h2>
+        <p><a href="#Workshop">workshop</a></p>
         <pre>
-        HTML links are defined with the <a> tag...
+        HTML links are defined with the  tag...
 
                 - &lt;a href="url" target=""&gt;Link text&lt;/a&gt;
                 - The href attribute specifies the URL of the page the link goes to
@@ -216,8 +233,8 @@
 
 
         <!-- เนื้อหาส่วนที่ 7 -->
-        <h2 id ="Lists (Ordered and Unordered)"class ="subtitle-color">Lists (Ordered and Unordered)</h2>
-        <p style="color: rgb(5, 134, 255);">workshop</p>
+        <h2 id="Lists (Ordered and Unordered)" class="subtitle-color">Lists (Ordered and Unordered)</h2>
+        <p><a href="#Workshop">workshop</a></p>
         <pre>
             HTML lists are defined with the &lt;ul&gt;, &lt;ol&gt;, and &lt;li&gt; tags...
                 - &lt;ul&gt;: Unordered list
@@ -267,8 +284,8 @@
         <hr>
 
         <!-- เนื้อหาส่วนที่ 8 -->
-        <h2 id ="Adding Images"class ="subtitle-color">Adding Images</h2>
-        <p style="color: rgb(5, 134, 255);">workshop</p>
+        <h2 id="Adding Images" class="subtitle-color">Adding Images</h2>
+        <p><a href="#Workshop">workshop</a></p>
         <pre>
             HTML images are defined with the &lt;img&gt; tag...
                 - &lt;img src="url" alt="description"&gt;
@@ -320,8 +337,9 @@
         <hr>
 
         <!-- เนื้อหาส่วนที่ 9 -->
-        <h2 id ="Creating Tables"class ="subtitle-color">Creating Tables</h2>
-        <p style="color: rgb(5, 134, 255);">workshop 1 workshop 2 </p>
+        <h2 id="Creating Tables" class="subtitle-color">Creating Tables</h2>
+        <p><a href="#Workshop">workshop 1</a></p>
+        <p><a href="#Workshop">workshop 2</a></p>
         <pre>
             HTML tables are defined with the &lt;table&gt;, &lt;tr&gt;, &lt;th&gt;, and &lt;td&gt; tags...
 
@@ -338,8 +356,9 @@
         <hr>
 
         <!-- เนื้อหาส่วนที่ 10 -->
-        <h2 id ="HTML Forms"class ="subtitle-color">HTML Forms</h2>
-        <p style="color: rgb(5, 134, 255);">workshop 1 workshop 2 </p>
+        <h2 id="HTML Forms" class="subtitle-color">HTML Forms</h2>
+        <p><a href="#Workshop">workshop 1</a></p>
+        <p><a href="#Workshop">workshop 2</a></p>
         <pre>
             HTML forms are defined with the &lt;form&gt; tag...
         
@@ -396,7 +415,7 @@
         <hr>
 
         <!-- เนื้อหาส่วนที่ 11 -->
-        <h2 id ="Semantic HTML"class ="subtitle-color">Semantic HTML</h2>
+        <h2 id="Semantic HTML" class="subtitle-color">Semantic HTML</h2>
         <pre>
             Semantic HTML elements clearly define the content of a web page...
             
@@ -421,7 +440,7 @@
         </ul>
         <a href="#top">
             <p>Top</p>
-        </a>
-        <footer>
-            <p>&copy; Wed Tutorial by Gamma </p>
-        </footer>
+
+            <footer>
+                <p>&copy; Wed Tutorial by Gamma </p>
+            </footer>
